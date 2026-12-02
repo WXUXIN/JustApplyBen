@@ -50,10 +50,10 @@ Marketing & Communications
 Product
 Technology
 Program
+Bachelor/Master Graduates & Internships
+PhD Graduates & Internships
 Seed Foundation Model Campus Recruitment
 Global Frontier Tech Recruitment Program
-PhD Graduates & Internships
-Bachelor/Master Graduates & Internships
 Project Intern
 Location
 Amsterdam
@@ -118,16 +118,16 @@ Technology
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
-Backend Software Engineer (SRE) Graduate (Cloud Infrastructure) - 2027 Start
-Technology - Backend
-Bachelor/Master Graduate - 2027 Start
-Singapore
-Regular
 Production System Engineer Intern (Infrastructure Engineering) - 2027 Start
 Technology - DevOps
 Undergraduate/Master Intern - 2027 Start
 Singapore
 Intern
+Backend Software Engineer (SRE) Graduate (Cloud Infrastructure) - 2027 Start
+Technology - Backend
+Bachelor/Master Graduate - 2027 Start
+Singapore
+Regular
 AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start
 Technology
 Bachelor/Master Graduate - 2027 Start
