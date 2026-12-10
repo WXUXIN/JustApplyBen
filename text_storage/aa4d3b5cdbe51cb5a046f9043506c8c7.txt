@@ -1,197 +1,40 @@
-Data Engineer Jobs in Singapore (20 Open Roles) | LinkedIn
+Sign Up | LinkedIn
+Agree & Join LinkedIn
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
 Skip to main content
 LinkedIn
-Data Engineer in Singapore
-Expand search
-Jobs
-This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection.
-Jobs
-People
-Learning
-Clear text
-Clear text
-Clear text
-Clear text
-Clear text
-Sign in
-Join now
-50 miles (80 km)
-Exact location
-5 miles (8 km)
-10 miles (16 km)
-25 miles (40 km)
-50 miles (80 km)
-Done
-Past 24 hours
-Past 24 hours
-Past week
-Past 24 hours
-Past month
-Done
-Company
-Clear text
-Tencent
-Agoda
-Absolute Kinetics Consultancy Pte Ltd
-Tech Aalto
-PayPal
-Done
-Easy Apply
-Under 10 applicants
-Where are the filters?
-You're now using AI-powered job search
-We're working to bring back all filters, but in the meantime, you can type them directly into your search to refine your results.
-Learn more
-Get notified about new
-Data Engineer
-jobs in
-Singapore
+Join LinkedIn
+Not you?
+Remove photo
+Email
+Password (6+ characters)
+First name
+Last name
+By clicking Agree & Join, you agree to the LinkedIn
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
 .
-Sign in to create job alert
-20
-Data Engineer Jobs in Singapore
-Big Data Developer / BI Engineer
-Big Data Developer / BI Engineer
-BYD SINGAPORE
-Singapore, Singapore
-4 hours ago
-Product Engineer (1 Year Contract)
-Product Engineer (1 Year Contract)
-Hafnia
-Singapore, Singapore
-Be an early applicant
-38 minutes ago
-Senior GenAI Analyst
-Senior GenAI Analyst
-Aon
-Singapore, Singapore
-Be an early applicant
-1 hour ago
-Sr Machine Learning Engineer
-Sr Machine Learning Engineer
-PayPal
-Singapore, Singapore
-Be an early applicant
-3 hours ago
-AI Engineer (DELMIA Quintiq)
-AI Engineer (DELMIA Quintiq)
-Dassault Systèmes
-Singapore, Singapore
-Be an early applicant
-1 hour ago
-Data Scientist
-Data Scientist
-EM Services Pte Ltd
-Singapore, Singapore
-Be an early applicant
-40 minutes ago
-Manager - Supply Chain Systems Development (Strategy & Transformation)
-Manager - Supply Chain Systems Development (Strategy & Transformation)
-ST Logistics
-Tuas, West Region, Singapore
-Be an early applicant
-44 minutes ago
-Infra & Data Engineer
-Infra & Data Engineer
-Tech Aalto
-Singapore, Singapore
-Be an early applicant
-7 minutes ago
-Data Science Intern
-Data Science Intern
-Tencent
-Singapore, Singapore
-Actively Hiring
-17 minutes ago
-Staff Software Engineer, GenAI
-Staff Software Engineer, GenAI
-Agoda
-Singapore
-Be an early applicant
-3 hours ago
-Senior Solution Engineer
-Senior Solution Engineer
-Partners Group
-Singapore, Singapore
-Actively Hiring
-5 hours ago
-ASM Global Internships
-ASM Global Internships
-ASM
-Singapore
-Be an early applicant
-1 hour ago
-Staff AI Systems & Inference Engineer
-Staff AI Systems & Inference Engineer
-ARM TECHNOLOGIEZ L.L.C
-Singapore, Singapore
-Be an early applicant
-1 hour ago
-GenAI Intern (Technical)
-GenAI Intern (Technical)
-The HEINEKEN Company
-Singapore, Singapore
-Be an early applicant
-1 hour ago
-Senior Software Engineer
-Senior Software Engineer
-LAI Games
-Singapore, Singapore
-Be an early applicant
-10 minutes ago
-Full Stack Engineer — Recommendation Engine
-Full Stack Engineer — Recommendation Engine
-Binance
-Singapore
-Be an early applicant
-18 minutes ago
-AI Project Manager – Data & Analytics (Location: East)
-AI Project Manager – Data & Analytics (Location: East)
-Optimum Solutions Pte Ltd
-Singapore, Singapore
-Be an early applicant
-38 minutes ago
-AI Systems & Automation Developer
-AI Systems & Automation Developer
-Absolute Kinetics Consultancy Pte Ltd
-Singapore
-Be an early applicant
-1 hour ago
-Business Analyst / Sharepoint Developer (Public Sector)
-Business Analyst / Sharepoint Developer (Public Sector)
-Websparks Pte Ltd
-Singapore, Singapore
-Be an early applicant
-1 hour ago
-Data Science Intern
-Data Science Intern
-Tencent
-Singapore, Singapore
-Actively Hiring
-17 minutes ago
-You've viewed all jobs for this search
-Big Data Developer / BI Engineer
-BYD SINGAPORE
-Singapore, Singapore
-4 hours ago
-28 applicants
-See who BYD SINGAPORE has hired for this role
-Apply
-Save
-Join or sign in to save this job
-Join to save
-Big Data Developer / BI Engineer
-at
-BYD SINGAPORE
+Agree & Join
+or
+Already on Linkedin?
+Sign in
+Security verification
+Sign in
 Email or phone
 Password
 Show
 Forgot password?
 Sign in
-Sign in with Email
 or
-New to LinkedIn?
-Join now
 By clicking Continue to join or sign in, you agree to LinkedIn’s
 User Agreement
 ,
@@ -199,86 +42,10 @@ Privacy Policy
 , and
 Cookie Policy
 .
-Report this job
-Use AI to assess how you fit
-Get AI-powered advice on this job and more exclusive features.
-Am I a good fit for this job?
-Tailor my resume
-Sign in to access AI-powered advices
-Email or phone
-Password
-Show
-Forgot password?
-Sign in
-Sign in with Email
-or
-New to LinkedIn?
+Continue with Google
+Continue with Google
+New to Linkedin?
 Join now
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
-Sign in to evaluate your skills
-Email or phone
-Password
-Show
-Forgot password?
-Sign in
-Sign in with Email
-or
-New to LinkedIn?
-Join now
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
-Sign in to tailor your resume
-Email or phone
-Password
-Show
-Forgot password?
-Sign in
-Sign in with Email
-or
-New to LinkedIn?
-Join now
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
-Job Description
-Responsible for the development and optimization of big data platforms, including:
-ETL Workflow Design & Implementation: Fullcycle design and implementation of data extraction, cleansing, transformation, and loading
-Data Warehouse Modeling & Architecture: Build data models based on data warehouse theories, design high-performance data warehouse architectures
-Reporting & Visualization: Develop complex reports, visual large screens, and mobile dashboards using Fanruan reporting tools (FineReport / FineBI)
-Data Analysis & Mining: Participate in big data application system development, conducting data analysis and mining according to business requirements
-Performance Optimization: Optimize data storage and computing performance to ensure system stability and scalability
-Requirement
-Bachelor's degree or above in Computer Science, Software Engineering, Data Science, or a related field.
-Proficient in big data technology stack (Hadoop / Spark / Hive / HBase) with hands-on experience in massive data processing
-Strong command of relational databases (Oracle / MySQL / SQL Server) and SQL tuning
-Solid understanding of data warehouse theories, capable of data modeling, ETL development, and OLAP analysis
-Skilled in Fanruan reporting tools with at least 2 full-cycle project delivery experience
-Minimum 3 years of experience in big data development or BI. Candidates with a background in finance, internet, or data analytics are preferred.
-Show more
-Show less
-Seniority level
-Associate
-Employment type
-Full-time
-Industries
-Motor Vehicle Manufacturing
-Referrals increase your chances of interviewing at BYD SINGAPORE by 2x
-See who you know
 LinkedIn
 © 2026
 About
@@ -328,28 +95,3 @@ Tiếng Việt (Vietnamese)
 简体中文 (Chinese (Simplified))
 正體中文 (Chinese (Traditional))
 Language
-Agree & Join LinkedIn
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
-Sign in to view more jobs
-Email or phone
-Password
-Show
-Forgot password?
-Sign in
-Sign in with Email
-or
-New to LinkedIn?
-Join now
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
