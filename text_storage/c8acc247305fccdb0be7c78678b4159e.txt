@@ -143,13 +143,13 @@ Technology - Infrastructure
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
-Technical Project Manager Graduate (Data Center Development) - 2027 Start
-Technology - Infrastructure
+Software Engineer Graduate (Data Management Suite, Traffic Infrastructure) - 2027 Start
+Technology
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
-Software Engineer Graduate (Data Management Suite, Traffic Infrastructure) - 2027 Start
-Technology
+Technical Project Manager Graduate (Data Center Development) - 2027 Start
+Technology - Infrastructure
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
