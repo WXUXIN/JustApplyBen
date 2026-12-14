@@ -118,23 +118,13 @@ Technology
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
-Big Data Engineer Intern (Data Management Suite, Data Integration) - 2027 Start
-Technology
-Undergraduate/Master Intern - 2027 Start
-Singapore
-Intern
 Data Engineer Graduate (TikTok Recommendation Ecosystem Architecture, Singapore) - 2027 Start (PhD)
 Technology - Big data
 PhD Graduates - 2027 Start
 Singapore
 Regular
-Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start
+Big Data Engineer Intern (Data Management Suite, Data Integration) - 2027 Start
 Technology
-Undergraduate/Master Intern - 2027 Start
-Singapore
-Intern
-Data Center Business Development and Commercial Intern (Data Center Development) - 2027 Start
-Technology - Infrastructure
 Undergraduate/Master Intern - 2027 Start
 Singapore
 Intern
@@ -143,6 +133,16 @@ Technology - Infrastructure
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
+Data Center Business Development and Commercial Intern (Data Center Development) - 2027 Start
+Technology - Infrastructure
+Undergraduate/Master Intern - 2027 Start
+Singapore
+Intern
+Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start
+Technology
+Undergraduate/Master Intern - 2027 Start
+Singapore
+Intern
 Technical Project Manager Graduate (Data Center Development) - 2027 Start
 Technology - Infrastructure
 Bachelor/Master Graduate - 2027 Start
@@ -153,7 +153,7 @@ Technology
 Bachelor/Master Graduate - 2027 Start
 Singapore
 Regular
-Show 12 out of 77 open roles
+Show 12 out of 76 open roles
 1
 2
 3
