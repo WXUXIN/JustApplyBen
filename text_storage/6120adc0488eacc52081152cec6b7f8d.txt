@@ -31,7 +31,6 @@ Miami, FL
 Munich, Germany
 New York, NY
 Norfolk, VA
-North America
 Palo Alto, CA
 Paris, France
 San Diego, CA
@@ -71,7 +70,6 @@ All
 Fixed-Term
 Full-time
 Internship
-Scholarship
 Business Development
 Apply
 Meritocracy Fellowship
