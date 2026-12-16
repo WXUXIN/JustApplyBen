@@ -111,7 +111,7 @@ Business Analysis and Strategy
 Business Software and Tools
 3,330+ courses
 Career Development
-750+ courses
+760+ courses
 Customer Service
 370+ courses
 Diversity, Equity, and Inclusion (DEI)
@@ -121,7 +121,7 @@ Finance and Accounting
 Human Resources
 960+ courses
 Leadership and Management
-3,020+ courses
+3,030+ courses
 Marketing
 1,300+ course
 Professional Development
@@ -161,7 +161,7 @@ Artificial Intelligence (AI)
 Cloud Computing
 1,980+ course
 Cybersecurity
-1,560+ course
+1,550+ course
 Data Science
 2,150+ courses
 Database Management
