@@ -1,14 +1,14 @@
 # Latest Frequent Scraper Results
 
-## 2026-12-18 17:20:01
+## 2026-12-18 21:33:37
 
 ### [https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory](https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory)
 
 **Line changes detected!**
 
 ```diff
-+ Recommend j
-- Recommend jobs fo
+- Recommend j
++ Recommend jobs
 ```
 
 ---
@@ -17,90 +17,7 @@
 **Line changes detected!**
 
 ```diff
-+ 1
-+ 2
-+ 3
-+ 4
-+ 5
-+ 6
-+ 7
-+ 8
-+ AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start
-+ AI Agent Algorithm Engineer Intern (Global E-Commerce,  Affiliate) - 2027 Start
-+ Advertising & Sales
-+ Amsterdam
-+ Ashburn
-+ Bachelor/Master Graduate - 2027 Start x6
-+ Bachelor/Master Graduates & Internships
-+ Backend Software Engineer (SRE) Graduate (Cloud Infrastructure) - 2027 Start
-+ Backend Software Engineer Graduate (Data Platform, Data Management Suite) - 2027 Start
-+ Backend Software Engineer Intern (Data Platform, Data Management Suite) - 2027 Start
-+ Bangkok
-+ Beijing
-+ Big Data Engineer Graduate (Data Management Suite, Data Integration) - 2027 Start
-+ Big Data Engineer Intern (Data Management Suite, Data Integration) - 2027 Start
-+ Chon Buri
-+ Clear all filters
-+ Corporate Functions
-+ Design
-+ Dubai
-+ Dublin
-+ Experienced
-+ Fullstack Software Engineer Graduate (Global Payment) - 2027 Start - Graduate (Global Payment) - 2027 Start
-+ Global Frontier Tech Recruitment Program
-+ Global Operations
-+ Graduates
-+ Gurgaon
-+ Hanoi
-+ Ho Chi Minh City
-+ Hong Kong (China)
-+ Intern x7
-+ Jakarta
-+ Jakarta Selatan
-+ Jakarta Utara
-+ Job Type
-+ Kuala Lumpur
-+ Kulai
-+ Location
-+ London
-+ Los Angeles
-+ Luxembourg
-+ Madrid
-+ Marketing & Communications
-+ Mexico City
-+ Munich
-+ New York
-+ Paris
-+ Pasig
-+ PhD Graduates & Internships
-+ Product
-+ Production Engineer Intern (AML Serving) - 2027 Start
-+ Production System Engineer Intern (Infrastructure Engineering) - 2027 Start
-+ Program
-+ Project Intern
-+ Regular x6
-+ Riyadh
-+ San Diego
-+ San Jose
-+ Sao Paulo
-+ Seattle
-+ Seed Foundation Model Campus Recruitment
-+ Seoul
-+ Show 12 out of 88 open roles
-+ Singapore x13
-+ Software Engineer Graduate (Data Management Suite, Traffic Infrastructure) - 2027 Start
-+ Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start
-+ Stockholm
-+ Sydney
-+ Taguig
-+ Team
-+ Technology x9
-+ Technology - Backend x2
-+ Technology - DevOps
-+ Technology - Frontend
-+ Tokyo
-+ Undergraduate/Master Intern - 2027 Start x6
-+ Washington D.C.
+No line changes.
 ```
 
 ---
@@ -118,7 +35,10 @@ No line changes.
 **Line changes detected!**
 
 ```diff
-No line changes.
+- AI Agent Algorithm Engineer Intern (Global E-Commerce,  Affiliate) - 2027 Start
++ Data AI Engineer Intern (Global Payment) - 2027 Start
+- Technology
++ Technology - Big data
 ```
 
 ---
