@@ -1,14 +1,14 @@
 # Latest Frequent Scraper Results
 
-## 2026-12-21 03:46:58
+## 2026-12-21 14:06:07
 
 ### [https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory](https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory)
 
 **Line changes detected!**
 
 ```diff
-+ Recomme
-- Recommend jobs
++ Recommend jobs fo
+- Recommend jobs for
 ```
 
 ---
@@ -17,8 +17,7 @@
 **Line changes detected!**
 
 ```diff
-- Show 12 out of 88 open roles
-+ Show 12 out of 90 open roles
+No line changes.
 ```
 
 ---
