@@ -1,32 +1,67 @@
 # Latest Scraper Results
 
-## 2026-12-21 10:02:10
+## 2026-12-22 09:48:59
 
 ### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
 
 **Line changes detected!**
 
 ```diff
-- 0
-+ 0 filters
-- 2026
-- Stripe, LLC.
-- filters
-- ©
-+ © 2026 Stripe, LLC.
++ 0
+- 0 filters
++ 2026
++ Stripe, LLC.
++ filters
++ ©
+- © 2026 Stripe, LLC.
 ```
 
 ---
-### [https://www.qube-rt.com/careers?location=London&sector=&experience=Students%20and%20New%20Grads](https://www.qube-rt.com/careers?location=London&sector=&experience=Students%20and%20New%20Grads)
+### [https://www.metacareers.com/jobs?roles%5B0%5D=Internship&offices%5B0%5D=London%252C%2520UK&offices%5B1%5D=Singapore&offices%5B2%5D=Menlo%2520Park%252C%2520CA&offices%5B3%5D=New%2520York%252C%2520NY&offices%5B4%5D=Seattle%252C%2520WA](https://www.metacareers.com/jobs?roles%5B0%5D=Internship&offices%5B0%5D=London%252C%2520UK&offices%5B1%5D=Singapore&offices%5B2%5D=Menlo%2520Park%252C%2520CA&offices%5B3%5D=New%2520York%252C%2520NY&offices%5B4%5D=Seattle%252C%2520WA)
 
 **Line changes detected!**
 
 ```diff
-+ ,
-+ 2027 - Internship, Data Engineering
-+ London
-+ Paris
-+ View opportunity
+- +1 more x2
+- 3D Product Design
++ AI Research
++ AI Research Scientist Intern, Neural Interfaces(PhD)
+- AR/VR
++ Artificial Intelligence
+- Bellevue, WA x2
+- Boston, MA x2
++ Burlingame, CA x2
+- Design
+- Design & User Experience
++ Engineering
+- Facebook Reality Labs
+- Internship - Engineering, Tech & Design
+- Machine Learning
+- Menlo Park, CA
++ New York, NY
+- Product Design Intern, Human Interface
++ Redmond, WA
+- Research x3
+- Research Scientist Intern, AI Alignment
+- Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
++ Research Scientist Intern, Generative AI & 3D Generation (PhD)
++ Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+- Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
++ Software Engineer Intern, Machine Learning (PhD)
++ Software Engineering
++ Sunnyvale, CA
+- University Grad - PhD & Postdoc x2
+- ⋅ x2
+```
+
+---
+### [https://www.drw.com/work-at-drw/listings?filterType=keyword&value=software](https://www.drw.com/work-at-drw/listings?filterType=keyword&value=software)
+
+**Line changes detected!**
+
+```diff
+- London
+- Senior Software Engineer - FICC Options Execution (Crypto)
 ```
 
 ---
@@ -35,8 +70,8 @@
 **Line changes detected!**
 
 ```diff
-- Recomme
-+ Recommend jobs for
++ Recommend jobs fo
+- Recommend jobs for me
 ```
 
 ---
@@ -45,7 +80,8 @@
 **Line changes detected!**
 
 ```diff
-No line changes.
+- Show 12 out of 90 open roles
++ Show 12 out of 91 open roles
 ```
 
 ---
