@@ -1,19 +1,18 @@
 # Latest Scraper Results
 
-## 2026-12-22 09:48:59
+## 2026-12-23 09:30:15
 
 ### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
 
 **Line changes detected!**
 
 ```diff
-+ 0
-- 0 filters
-+ 2026
-+ Stripe, LLC.
-+ filters
-+ ©
-- © 2026 Stripe, LLC.
++ 1 of 61
+- 1 of 62
++ 61
++ 61 of 61
+- 62
+- 62 of 62
 ```
 
 ---
@@ -22,36 +21,9 @@
 **Line changes detected!**
 
 ```diff
-- +1 more x2
-- 3D Product Design
-+ AI Research
-+ AI Research Scientist Intern, Neural Interfaces(PhD)
-- AR/VR
-+ Artificial Intelligence
-- Bellevue, WA x2
-- Boston, MA x2
-+ Burlingame, CA x2
-- Design
-- Design & User Experience
-+ Engineering
-- Facebook Reality Labs
-- Internship - Engineering, Tech & Design
-- Machine Learning
-- Menlo Park, CA
-+ New York, NY
-- Product Design Intern, Human Interface
-+ Redmond, WA
-- Research x3
-- Research Scientist Intern, AI Alignment
-- Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
-+ Research Scientist Intern, Generative AI & 3D Generation (PhD)
-+ Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
-- Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
-+ Software Engineer Intern, Machine Learning (PhD)
-+ Software Engineering
-+ Sunnyvale, CA
-- University Grad - PhD & Postdoc x2
-- ⋅ x2
++ 76 Items
+- 77 Items
+- Sales and Marketing
 ```
 
 ---
@@ -60,18 +32,18 @@
 **Line changes detected!**
 
 ```diff
-- London
-- Senior Software Engineer - FICC Options Execution (Crypto)
+No line changes.
 ```
 
 ---
-### [https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory](https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory)
+### [https://www.quantedge.com/careers](https://www.quantedge.com/careers)
 
 **Line changes detected!**
 
 ```diff
-+ Recommend jobs fo
-- Recommend jobs for me
++ Please also note that Quantedge Capital does not currently accept any funds or process any transactions in the form of cryptocurrencies.
+- Please be cautious of fraudsters and scammers impersonating Quantedge Capital, and its employees.
++ Warning: Please verify the identities of persons you deal with, and be cautious of fraudsters and scammers impersonating Quantedge Capital and/or its employees.
 ```
 
 ---
@@ -80,8 +52,7 @@
 **Line changes detected!**
 
 ```diff
-- Show 12 out of 90 open roles
-+ Show 12 out of 91 open roles
+No line changes.
 ```
 
 ---
