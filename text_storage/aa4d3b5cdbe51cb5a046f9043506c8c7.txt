@@ -1,40 +1,59 @@
-Sign Up | LinkedIn
-Agree & Join LinkedIn
-By clicking Continue to join or sign in, you agree to LinkedIn’s
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
+Data Engineer Jobs in Singapore (16 Open Roles) | LinkedIn
 Skip to main content
 LinkedIn
-Join LinkedIn
-Not you?
-Remove photo
-Email
-Password (6+ characters)
-First name
-Last name
-By clicking Agree & Join, you agree to the LinkedIn
-User Agreement
-,
-Privacy Policy
-, and
-Cookie Policy
-.
-Agree & Join
-or
-Already on Linkedin?
+Data Engineer in Singapore
+Expand search
+Jobs
+This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection.
+Jobs
+People
+Learning
+Clear text
+Clear text
+Clear text
+Clear text
+Clear text
 Sign in
-Security verification
-Sign in
+Join now
+50 miles (80 km)
+Exact location
+5 miles (8 km)
+10 miles (16 km)
+25 miles (40 km)
+50 miles (80 km)
+Done
+Past 24 hours
+Past 24 hours
+Past week
+Past 24 hours
+Past month
+Done
+Company
+Clear text
+OCBC
+Fugro
+TikTok
+Cargill
+Thermo Fisher Scientific
+Done
+Easy Apply
+Under 10 applicants
+Where are the filters?
+You're now using AI-powered job search
+We're working to bring back all filters, but in the meantime, you can type them directly into your search to refine your results.
+Learn more
+Get notified when a new job is posted.
+Set alert
+Sign in to set job alerts for “Data Engineer” roles.
 Email or phone
 Password
 Show
 Forgot password?
 Sign in
+Sign in with Email
 or
+New to LinkedIn?
+Join now
 By clicking Continue to join or sign in, you agree to LinkedIn’s
 User Agreement
 ,
@@ -42,10 +61,256 @@ Privacy Policy
 , and
 Cookie Policy
 .
-Continue with Google
-Continue with Google
-New to Linkedin?
+16
+Data Engineer Jobs in Singapore
+AI Data Engineer
+AI Data Engineer
+Fugro
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+AI Specialist
+AI Specialist
+Fugro
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+Machine Learning Engineer (Payment & Risk) - Global Payment - Singapore
+Machine Learning Engineer (Payment & Risk) - Global Payment - Singapore
+ByteDance
+Singapore, Singapore
+Be an early applicant
+4 hours ago
+Forward Deployed Engineer
+Forward Deployed Engineer
+Zendesk
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+Data Analyst - Supply Chain
+Data Analyst - Supply Chain
+Thermo Fisher Scientific
+Singapore, Singapore
+Be an early applicant
+5 hours ago
+Technology intern - YTP
+Technology intern - YTP
+Deutsche Bank
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+College Intern
+College Intern
+Applied Materials South East Asia
+Singapore, Singapore
+5 hours ago
+Industrial AI & Process Technology Engineer
+Industrial AI & Process Technology Engineer
+Evonik
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+Senior AI Researcher
+Senior AI Researcher
+Cargill
+Singapore, Singapore
+Actively Hiring
+5 hours ago
+Data Scientist - TikTok Integrity and Safety
+Data Scientist - TikTok Integrity and Safety
+TikTok
+Singapore, Singapore
+Be an early applicant
+4 hours ago
+Data Scientist, AI Lab
+Data Scientist, AI Lab
+OCBC
+Singapore, Singapore
+Actively Hiring
+3 hours ago
+Engineering and Solutioning Lead
+Engineering and Solutioning Lead
+HSBC
+Singapore, Singapore
+Actively Hiring
+4 hours ago
+Model Data Operations Specialist, Evaluation & Judgement Center, Platform Responsibility
+Model Data Operations Specialist, Evaluation & Judgement Center, Platform Responsibility
+TikTok
+Singapore, Singapore
+Be an early applicant
+4 hours ago
+Quantitative Researcher | Trading Team
+Quantitative Researcher | Trading Team
+Jump Trading
+Singapore
+4 hours ago
+Internship: Global Markets, Asset Liability Management, Central Liability Unit [Jul to Dec 2026]
+Internship: Global Markets, Asset Liability Management, Central Liability Unit [Jul to Dec 2026]
+OCBC
+Singapore, Singapore
+Actively Hiring
+4 hours ago
+Solution Architect – Treasury and Securities (VP)
+Solution Architect – Treasury and Securities (VP)
+OCBC
+Singapore, Singapore
+Actively Hiring
+4 hours ago
+You've viewed all jobs for this search
+AI Data Engineer
+Fugro
+Singapore, Singapore
+5 hours ago
+Over 200 applicants
+See who Fugro has hired for this role
+Apply
+Join or sign in to find your next job
+Join to apply for the
+AI Data Engineer
+role at
+Fugro
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
 Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Save
+Report this job
+Use AI to assess how you fit
+Get AI-powered advice on this job and more exclusive features.
+Am I a good fit for this job?
+Tailor my resume
+Sign in to access AI-powered advices
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to evaluate your skills
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to tailor your resume
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Job Description
+Who we are
+Do you want to join our Geo-data revolution? Fugro’s global reach and unique know-how will put the world at your fingertips. Our love of exploration and technical expertise help us to provide our clients with invaluable insights. We source and make sense of the most relevant Geo-data for their needs, so they can design, build and operate their assets more safely, sustainably and efficiently. But we’re always looking for new talent to take the next step with us. For bright minds who enjoy meaningful work and want to push our pioneering spirit further. For individuals who can take the initiative but work well within a team.
+Job Summary
+The Data Engineer designs, builds and maintains data pipelines, integrations and data structures that support AI, machine learning, analytics and automation solutions. The role works with approved enterprise data platforms, including Databricks and Microsoft Fabric (medallion architecture), to ensure data is reliable, secure, well-governed and ready for approved technical and business use cases.
+This is a 3-year fixed term contract for placement in Singapore, and only open to SG/PR candidates.
+Key Responsibilities
+Data Pipeline development
+Design, build and maintain data pipelines for AI, analytics and automation solutions.
+Ingest, transform and deliver data from enterprise systems, files, databases and approved platforms.
+Build repeatable ETL/ELT processes that are reliable, scalable and maintainable.
+Monitor pipeline performance and resolve data flow issues where required.
+Data Integration & Platform Support
+Integrate data across Microsoft enterprise systems, cloud platforms and business applications.
+Support data movement between source systems, data platforms, AI environments and reporting tools.
+Develop connectors, APIs or data services where required to support solution delivery.
+Work with existing enterprise platforms; Microsoft Fabric, Databricks, Power Platform and related cloud services.
+Data Quality & Modelling
+Implement monitoring, error handling, lineage, and auditability for data pipelines and datasets.
+Support data modelling for analytics, AI/ML and application use cases.
+Ensure datasets are accurate, consistent, documented and fit for intended use.
+Work with data owners and stakeholders to resolve data quality issues.
+AI/ML Data Enablement
+Prepare and structure data for machine learning, model evaluation and AI solution development.
+Support feature engineering, training datasets, evaluation datasets and production data flows.
+Work with AI/ML Engineers to ensure models receive reliable and governed data inputs.
+Support ongoing data requirements for deployed AI and automation solutions.
+Security, Governance & Documentation
+Apply access control, privacy, security and data governance requirements to data solutions.
+Document data flows, transformations, dependencies and known limitations.
+Maintain clear handover and support documentation for pipelines and integrations.
+Ensure data engineering work aligns with architectural and operational standards.
+Requirements
+Education  Tertiary institution/ bachelor’s degree (IT, Computer Science, Engineering, Data/AI, or equivalent experience)
+Working experience  5+ years (Experience designing, building and maintaining data pipelines or data integrations.)
+Strong SQL and Python/PySpark skills for data processing, transformation and automation.
+Experience supporting AI/ML, analytics or automation solutions with reliable data inputs.
+Experience with ETL/ELT, data modelling, data quality and metadata management.
+Experience integrating data from enterprise systems, APIs, files and databases.
+Familiarity with security, privacy and data governance requirements.
+Experience working in agile or collaborative technical delivery environments.
+CI/CD and git-based deployment workflows
+Management experience  0-1 years Formal people management experience is not required. Exposure to collaborative projects and agile delivery.
+Experience contributing to AI, analytics, automation or data platform initiatives through hands-on data engineering, integration and technical delivery. Technical skills and experience
+Microsoft Fabric or Databricks with a medallion architecture
+SQL and Python/PySpark
+Knowledge of data practices (dimensional models, normalizing data, etc.)
+Knowledge of data platform design (federated versus centralized, etc.)
+Strong troubleshooting skills with focus on root cause resolution.
+Microsoft certifications are a plus
+Experience with Copilot 365, Copilot Studio, Github Copilot, Azure data services
+How To Apply
+Please include your latest resume in the application.
+We regret to inform this position is open only to SG/PR
+We regret to inform that we will only process applications made via our Careers website (and other linked portals) and only shortlisted applicants will be contacted.
+Disclaimer For Recruitment Agencies
+Fugro does not accept any unsolicited applications from recruitment agencies. Acquisition to Fugro Recruitment or any Fugro employee is not appreciated
+.
+Show more
+Show less
+Seniority level
+Not Applicable
+Employment type
+Full-time
+Industries
+Civil Engineering
+Referrals increase your chances of interviewing at Fugro by 2x
+See who you know
 LinkedIn
 © 2026
 About
@@ -95,3 +360,28 @@ Tiếng Việt (Vietnamese)
 简体中文 (Chinese (Simplified))
 正體中文 (Chinese (Traditional))
 Language
+Agree & Join LinkedIn
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to view more jobs
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
