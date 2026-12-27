@@ -1,14 +1,23 @@
 # Latest Frequent Scraper Results
 
-## 2026-12-27 04:01:50
+## 2026-12-27 12:36:14
 
 ### [https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory](https://lifeattiktok.com/referral/tiktok/campus/?keywords=Engineer&category=&location=CT_163&project=7459986622530078983%2C7459987887569733896&type=&job_hot_flag=&current=1&limit=10&functionCategory)
 
 **Line changes detected!**
 
 ```diff
++ Recommend jobs
 - Recommend jobs f
-+ Recommend jobs fo
+```
+
+---
+### [https://joinbytedance.com/search?job_category_id_list=&location_code_list=CT_163&recruitment_id_list=202%2C301%2C201&subject_id_list=&tag_id_list=&keyword=Engineer&limit=12&offset=0](https://joinbytedance.com/search?job_category_id_list=&location_code_list=CT_163&recruitment_id_list=202%2C301%2C201&subject_id_list=&tag_id_list=&keyword=Engineer&limit=12&offset=0)
+
+**Line changes detected!**
+
+```diff
+No line changes.
 ```
 
 ---
@@ -17,170 +26,208 @@
 **Line changes detected!**
 
 ```diff
-+ ,
-+ , and
 + .
-- 0 notifications
-- About
-- Administrative Assistant
-+ Agree & Join
-+ Agree & Join LinkedIn
-+ Already on Linkedin?
-- Anyone looking to navigate their professional life.
-- Articles
-+ Bahasa Indonesia (Indonesian)
-+ Bahasa Malaysia (Malay)
-- Blog
-- Browse LinkedIn
-- Business Development
-- Business Solutions
-+ By clicking Agree & Join, you agree to the LinkedIn
-+ By clicking Continue to join or sign in, you agree to LinkedIn’s x2
-- By continuing, you agree to LinkedIn’s x2
-- CRM Software
-- Career
-- Careers
-- Choose a topic
-- Companies
-- Connect with buyers who have first-hand experience to find the best products for you.
-- Connect with people who can help
-+ Continue with Google x2
-+ Cookie Policy
-- Crossclimb
-- Customer Service
-+ Dansk (Danish)
-- Desktop Publishing Software
-+ Deutsch (German)
-- Developers
-- Directories
-- Discover relevant posts and expert insights — curated by topic and in one place.
-- Discover the best software tools
-- Discover your next opportunities
-- E-Commerce Platforms
-- Ecommerce
-- Education
-+ Email
++ 1 hour ago x2
++ 10 miles (16 km)
++ 191 applicants
++ 2 hours ago x29
++ 25 miles (40 km)
++ 25 minutes ago x2
++ 26 minutes ago
++ 3 hours ago x15
++ 39 minutes ago
++ 4 hours ago
++ 41 minutes ago
++ 48 minutes ago
++ 5 hours ago x2
++ 5 miles (8 km)
++ 50 miles (80 km) x2
++ 56
++ 57 minutes ago x2
++ 7–10+ years of experience in cloud-native data engineering, with strong hands-on architecture, delivery, and production support experience on AWS & Snowflake.
++ AI Centre of Excellence, Full-Stack Engineer (Generative AI) x2
++ APAC Data and Analytics Specialist – Digital Intelligence x4
++ AVP/VP, AI Engineer, Technology Group x2
++ AWS services : S3 (data lake structures and archival), Lambda, KMS, Transfer Family, CloudWatch, and SageMaker.
++ Accountabilities :
++ Actively Hiring x36
++ Advisory - Consulting, Forensic Data Analytics | Graduate Associate 2027 x2
+- Agree & Join
++ Airflow or similar data orchestration tools : DAG design, orchestration, scheduling, dependency management, retry patterns, and observability.
++ Algorithm Engineer Intern (Global Payment) - 2027 Start x2
+- Already on Linkedin?
++ Amperesand
++ Apply
++ Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start x2
++ Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start x2
++ Bank of America
++ Be an early applicant x11
++ Boku x2
+- By clicking Agree & Join, you agree to the LinkedIn
++ By clicking Continue to join or sign in, you agree to LinkedIn’s
++ ByteDance x14
++ Clear text x6
++ Coach and mentor engineers through design reviews, code reviews, troubleshooting, and day-to-day technical guidance without direct people management responsibility.
++ Collaboration & Enablement: Work with architects, stewards, platform engineers, BI teams, and business stakeholders to shape requirements into implementable data contracts and trusted datasets for self-service analytics.
++ Company
++ Consulting, SAP Tech Enablement | Graduate Associate 2027 x2
+- Continue with Google x2
++ Data AI Engineer Intern (Global Payment) - 2027 Start x2
++ Data Analyst Intern x2
++ Data Engineer
++ Data Engineer Jobs in Singapore
++ Data Engineer Jobs in Singapore (56 Open Roles) | LinkedIn
++ Data Engineer in Singapore
++ Data Governance Manager x2
++ Data Quality & Trusted Data : Embed automated data quality controls into pipelines and curated layers, including validation, anomaly detection, reconciliation, and schema drift checks.
++ Data Science Intern (Global Payment) - 2027 Start x2
++ Data Scientist x2
++ Decision Rights : Technical design decisions within assigned initiatives, implementation patterns, code quality expectations, incident recovery actions, and recommendations on engineering prioritization and standards uplift.
++ Deep hands-on technical expertise , including:
++ Dell Technologies
++ Deloitte
++ Demonstrated success delivering medallion architecture (Bronze/Silver/Gold) and enabling self-service data use cases.
++ Demonstrated technical leadership through design reviews, code reviews, mentoring, and troubleshooting guidance without formal team management responsibility.
++ Develop reusable engineering patterns , frameworks, and automation to improve delivery speed, quality, and maintainability.
++ Done x3
++ Drive production reliability, observability, and root-cause elimination for critical pipelines and datasets.
++ Dyson
++ ELT/ETL frameworks : Airbyte, Fivetran, and custom connector understanding or development.
++ Easy Apply
+- Email
 + Email or phone
-- Engineering
-+ English (English)
-+ Español (Spanish)
-- Explore top LinkedIn content
-- Featured
-- Finance x2
-- Find jobs
-- Find people
-- Find the right job or internship for you
-+ First name
++ Employment type
++ Engineering Intern 1 x2
++ Engineering Standards & Quality : Establish and enforce practical engineering standards across SQL, Python, DAG design, CI/CD, testing, observability, RBAC-aware implementation, and cost-aware design.
++ Exact location
++ Executive Director, Head Compliance Applied R&D, Compliance Analytics & Insights, Group Compliance x2
++ Expand search
++ Experience implementing automated data quality controls, remediation workflows, and data lineage-aware engineering practices across enterprise datasets.
++ Experience partnering with BI and business teams to design modelled datasets and enable self-service analytics.
++ Familiarity with machine learning or AI integration using platforms like AWS SageMaker.
++ Fireworks AI x2
+- First name
 + Forgot password?
-+ Français (French)
-- Games x2
-- General
-- Get Started
-+ Guest Controls
-- Guest controls
-- Help Center
-- Help Desk Software
-- Human Resources
-- Human Resources Management Systems
-- Information Technology
-+ Italiano (Italian)
-- Jobs x3
-+ Join LinkedIn
-- Join now x2
-- Join your colleagues, classmates, and friends on LinkedIn. x3
-- Keep your mind sharp with games
-+ Last name
-- Leadership
-- Learn the skills you need to succeed
-- Learning x4
-+ LinkedIn x2
-- LinkedIn Corporation © 2026
-- Log In or Sign Up | LinkedIn
-+ Magyar (Hungarian)
-- Marketing x2
-- Members
-- Mini Sudoku
-- Mobile
-+ Nederlands (Dutch)
-- New to LinkedIn? x2
-+ New to Linkedin?
-- News
-- Newsletters
-+ Norsk (Norwegian)
-+ Not you?
-- Operations
++ Forward Deployed Engineer Intern x2
++ Full-time
++ GIC
++ Get notified about new
++ GoTo Financial - Lead Data Scientist - LLM Platform (Artificial Intelligence/AI) x2
++ GoTo Group x4
++ Gojek - Senior Data Scientist - Search & Recommendation x2
++ Gojek - Senior Data Scientist- Allocation x2
++ Industries
++ Intern - Chemical Laboratory and Document Management x2
++ Intern - Indirect Regional Supplier Manager x2
++ Intern - Manufacturing Dry Etch x2
++ Intern - Manufacturing Technician (Dry Etch) x2
++ Intern - Product Development Engineer x2
++ JPMorganChase x2
++ Jobs x2
+- Join LinkedIn
++ Join now x2
++ Join or sign in to find your next job
++ Join to apply for the
++ KPMG Singapore x4
++ Lam Research
+- Last name
++ Lead Software Engineer, Commodities Technology — Energy x2
++ Learn more
++ Learning
++ MLSys Backend Engineer Graduate (AML Ark) - 2027 Start x2
++ Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start x2
++ Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start x2
++ Machine Learning System Engineer - Data AML - Soaring Star Talent Program x2
++ Member of Technical Staff, Applied Machine Learning Engineer, Singapore x2
++ Member of Technical Staff, Cloud Infrastructure, Singapore x2
++ Micron Technology x9
++ Minimum Profile/ Track Record:
++ New to LinkedIn? x2
+- New to Linkedin?
++ Newtone consulting x2
++ Not Applicable
+- Not you?
++ Operational Excellence : Own production stability for critical pipelines and datasets, including incident triage, recovery leadership, RCA, and preventative improvement actions.
++ Own technical delivery of complex, high-impact data engineering initiatives across ingestion, transformation , modeling, and operational stabilization.
++ Partner with Data Architecture, Platform Engineering, Data Quality Stewards, BI, and business stakeholders to translate requirements into trusted and scalable data products.
 + Password
-+ Password (6+ characters)
-- Patches
-- People
-- People Search
-- Pinpoint
-+ Polski (Polish)
-+ Português (Portuguese)
-- Post a job
-- Post your job for millions of people to see
-- Posts
-- Press
-+ Privacy Policy
-- Productivity
-- Products x2
-- Project Management
-- Project Management Software
-- Queens
-- Recruiting Software
-+ Remove photo
-- Retail Associate
-+ Română (Romanian)
-- Sales
-- Sales Intelligence Software
-- Schools
-+ Security verification
-- Services x2
+- Password (6+ characters)
++ Past 24 hours x3
++ Past month
++ Past week
++ People
++ Principal Backend Software Engineer x2
++ Principal CRM Engineer x2
++ Principal Data Engineer x4
++ Principal/Staff ML/AI Engineer, Product Engineering, STPG x2
++ Proven ability to troubleshoot complex data issues , lead root-cause analysis, and improve production stability through mechanisms rather than repeated manual intervention.
++ Python and SQL : pipeline scripting, transformation logic, data validation, and operational tooling.
++ Quantitative Trading & Research - AI Scientist, Quantitative Research - Associate x2
++ Recommendation System Architecture Engineer- Soaring Star Talent Program x2
++ Referrals increase your chances of interviewing at StarHub by 2x
+- Remove photo
++ Report this job
++ Resources : Individual contributor role operating as the senior-most hands-on engineer within the Data Engineering team, with responsibility to guide and uplift engineers across Singapore, Malaysia and India through technical leadership.
++ Responsibilities :
++ Reusable Enablement: Build reusable components, templates, runbooks, and agentic delivery patterns to reduce duplicated effort, improve maintainability, and raise engineering velocity.
++ Robotics Software Engineer x2
++ Role Mission:
++ SR&T: Senior Consultant / Manager - Financial Crime Technology & Transformation - SG x2
++ Save
++ Scope : Complex pipelines, curated datasets, reusable engineering patterns, and production reliability across the DXP Data Platform (C360, Datapipe ingestion solution based on Apache Airbyte & Airflow, Snowflake, SageMaker, Cloud native skills).
+- Security verification
++ See who StarHub has hired for this role
++ See who you know
++ Senior Backend Software Engineer I x2
++ Senior Business Data Analyst – Strategic Partnerships x2
++ Senior Director, AI-Ready Data & Harness Engineering x2
++ Senior Software Engineer - Backend x2
++ Senior Software Engineer – .NET / Power BI / SQL x2
++ Senior Systems Engineer x2
++ Seniority level
++ Serve as the senior technical leader within the Data Engineering function, setting implementation direction, reviewing design quality, and uplifting engineering standards across the team.
 + Show
-- Show all x2
-- Show more jobs
-- Sign Up
-+ Sign Up | LinkedIn
-+ Sign in x2
-- Sign in with email x2
-- Social Networking Software
-- Soft Skills & Emotional Intelligence
-+ Suomi (Finnish)
-+ Svenska (Swedish)
-+ Tagalog (Tagalog)
-- Take a break and reconnect with your network through quick daily games.
-- Talent
-- Tango
-- Technology
-+ Tiếng Việt (Vietnamese)
-- Top Colleges
-- Top Companies
-- Top Content
-- Top Startups
-+ Türkçe (Turkish)
-+ User Agreement
-- Welcome to your professional community x4
-- Who is LinkedIn for?
-- Zip
-+ or x2
-+ © 2026
-+ Čeština (Czech)
-+ Ελληνικά (Greek)
-+ Русский (Russian)
-+ Українська (Ukrainian)
-+ עברית (Hebrew)
-+ العربية (Arabic)
-+ فارسی (Persian)
-+ मराठी (Marathi)
-+ हिंदी (Hindi)
-+ বাংলা (Bangla)
-+ ਪੰਜਾਬੀ (Punjabi)
-+ తెలుగు (Telugu)
-+ ภาษาไทย (Thai)
-+ 日本語 (Japanese)
-+ 正體中文 (Chinese (Traditional))
-+ 简体中文 (Chinese (Simplified))
-+ 한국어 (Korean)
++ Show less
++ Show more
+- Sign Up | LinkedIn
++ Sign in to create job alert
++ Sign in to view more jobs
++ Sign in with Email x2
++ Simular
++ Singapore x21
++ Singapore, Singapore x37
++ Singtel x2
++ Snowflake : schema design, Streams/Tasks, Stored Procedures, UDFs, RBAC-aware development, performance tuning, cost monitoring, Cortex AI, and Streamlit.
++ Software Engineer Graduate (Global Payment-Payment Product and Solution) - 2027 Start x2
++ Software Engineer Intern (Data Management Suite, Traffic Infrastructure) - 2027 Start x2
++ Solutions Architect Intern (BytePlus, Singapore) - 2027 Start x2
++ Staff Software Engineer, Agentic Factory and Operations Software x2
++ Staff/Senior/Engineer, Global Front End Planning SG Satellite Scenario and Capital x2
++ Stakeholders : Data Engineering, Platform Engineering, Architecture & Governance, BI, Data Science, Data Quality Stewards, Business Data Owners, Infrastructure, Cybersecurity/ISO, and Application domain teams.
++ StarHub x4
++ Strong track record delivering complex data engineering initiatives independently, with the ability to operate across both build and run responsibilities.
++ Team Scope/ Stakeholders:
++ Technical Delivery & Solution Design : Lead design and implementation of complex ingestion, transformation, and curated data model solutions across Datapipe, Snowflake, and AWS, ensuring scalable, reusable, and cost-efficient patterns.
++ Technical Leadership by Influence: Act as the senior technical escalation point for difficult engineering and production issues, while coaching Senior Data Engineers and Data Engineers through design and implementation guidance.
++ Telecommunications
++ This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection.
++ To provide technical leadership within StarHub’s Digital Experience Platform (DXP) Data organization by designing, delivering, and operationalizing complex data pipelines, curated datasets, and reusable engineering patterns on the cloud-native data platform. This role drives technical excellence across data ingestion, transformation, modeling, DataOps, and production reliability to enable trusted, scalable, and self-service analytics across business domains.
++ Track record of raising team engineering quality through reusable patterns, operational discipline, and technical coaching.
++ UOB x6
++ UPS x2
++ Under 10 applicants
++ VP, Data Scientist, Enterprise AI, Innovation Group x2
++ VP, SME Digital Banking Analytics, Group Wholesale Banking x2
++ Vice President, Data Analytics, Group Wholesale Banking x2
++ Vice President, Data Scientist, Group Retail x2
++ Vice President, Software Engineer II, Enterprise Risk and Finance Technology x2
++ We're working to bring back all filters, but in the meantime, you can type them directly into your search to refine your results.
++ Where are the filters?
++ You're now using AI-powered job search
++ You've viewed all jobs for this search
++ foodpanda x2
++ jobs in
++ role at
 ```
 
 ---
@@ -207,97 +254,55 @@ No line changes.
 **Line changes detected!**
 
 ```diff
-- - Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field.
-- - Background in resource scheduling and optimization
-- - Collaborate with AI infrastructure teams to integrate specialized tooling and execution environments;
-- - Continuously improve platform efficiency and cost-effectiveness through system optimization;
-- - Contributions to open-source infrastructure projects
-- - Deep understanding of Linux, networking (TCP/IP, HTTP), and distributed systems.
-- - Design, develop, and optimize the core platform services and ecosystem components;
-- - Establish and enforce platform engineering best practices across internal product lines;
-- - Experience in infrastructure products (e.g., monitoring, logging, service mesh, storage).
-- - Experience with PaaS platforms or service deployment systems
-- - Familiarity with cloud-native technologies (Kubernetes, Docker) and large-scale system design.
-- - Knowledge of AI/ML platform infrastructure and tooling
-- - Proficiency in Go/Python/Rust/Typescript and strong systems programming skills.
-- .
-- 1 hour ago x10
-- 1 year ago
-- 2 hours ago x10
-- 20
-- AI & Cloud Solution Architect, BytePlus - Indonesia x2
-- About The Team
-- About Us
-- Actively Hiring x2
-- As ByteDancers, we strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our Company, and our users. When we create and grow together, the possibilities are limitless. Join us.​
-- BNPL Product Manager - Global Payment x2
-- Be among the first 25 applicants
-- Be an early applicant x18
-- Beijing, China
-- ByteDance x21
-- ByteDance is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At ByteDance, our mission is to inspire creativity and enrich life. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​
-- Card Growth Strategy Product Manager - Global Payment x2
-- Customer Success Manager - BytePlus - London, UK x2
-- Diversity & Inclusion​
-- Employment type
-- Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. With a suite of more than a dozen products, including TikTok, Lemon8, CapCut and Pico as well as platforms specific to the China market, including Toutiao, Douyin, and Xigua, ByteDance has made it easier and more fun for people to connect with, consume, and create content.​
-- Full-time
-- Get notified about new
-- Global Data Center Infrastructure Technology Expert (Commissioning), DCS x2
-- Global Network Acquisition Manager - Transport Network x2
-- Industries
-- Inspiring creativity is at the core of ByteDance's mission. Our innovative products are built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and enrich life - a mission we work towards every day.​
-- Jakarta, Jakarta, Indonesia x2
-- Jobs
-- Jobs Jobs at ByteDance in Worldwide (20 Open Roles) | LinkedIn
-+ Jobs Jobs at ByteDance in Worldwide | LinkedIn
++ ,
++ , and
++ .
++ Agree & Join
++ Already on Linkedin?
++ By clicking Agree & Join, you agree to the LinkedIn
+- ByteDance x2
+- Clear text x6
++ Continue with Google x2
++ Cookie Policy
+- Done x2
+- Easy Apply
++ Email
+- Expand search
++ First name
+- Jobs x2
+- Jobs Jobs at ByteDance in Worldwide | LinkedIn
 - Jobs in Worldwide
-+ Jobs jobs in Worldwide
-- Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia
-- London, England, United Kingdom
-- Los Angeles, CA x2
-- MEA Regional Partnership Manager - BytePlus x2
-- Mid-Senior level
-- Minimum Qualifications:
-- Network Acquisition Manager - AMER x6
-- Network Operation Engineer, Physical Network Infrastructure x2
-- No longer accepting applications
-- Operations and Platform Engineer - Traffic Infrastructure x2
-- Our mission is to enable safer deployment processes, expand deployment capabilities, and deliver robust control mechanisms to optimize business operations and reduce costs. As part of our drive for innovation, we are continuously expanding our PaaS offerings to support AI infrastructure development through next generation technologies with MCP and AI Sandbox.
-+ Please make sure your keywords are spelled correctly
-- Preferred Qualifications:
-- Qualifications
-- Referrals increase your chances of interviewing at ByteDance by 2x
-- Report this job
-- Responsibilities
-- Riyadh, Riyadh, Saudi Arabia
-- San Jose, CA x5
-- Seattle, WA
-- See who ByteDance has hired for this role
-- See who you know
-- Senior Cloud Infrastructure Architect x2
-- Seniority level
-- Shanghai, Shanghai, China
-- Show less
-- Show more
-- Sign in to create job alert
-- Singapore, Singapore x6
-- Site Reliability Engineer - Traffic Infrastructure x2
-- Software Engineer (Payment Network) - Global Payment - Singapore Open - Global Payment x2
-- Software Engineer - Service Platform
-- Software Engineer, Financial Product and Solution - Global Payment (San Jose) x2
-- Software Engineer, Global Payment - Global Payment x2
-- Tech Solution Sales Specialist - BytePlus x2
-- Technology, Information and Internet
-- The Service Platform team builds the cloud foundation that powers ByteDance's global ecosystem, providing comprehensive infrastructure solutions including serverless computing and resource quota management for full-stack engineering teams across the organization.
-- TikTok应用广告产品策略与运营（出海业务）-Global Business Solutions x2
-+ We couldn’t find a match for
-- What you will be doing:
-- Why Join ByteDance
-- Worldwide
-- You've viewed all jobs for this search
-- jobs in
-- 招聘专家-抖音电商/国际电商（北京/上海） x2
+- Jobs jobs in Worldwide
++ Join LinkedIn
+- Join now
++ Last name
+- Learn more
+- Learning
+- New to LinkedIn?
++ New to Linkedin?
++ Not you?
++ Password (6+ characters)
+- Past 24 hours x3
+- Past month
+- Past week
+- People
+- Please make sure your keywords are spelled correctly
++ Privacy Policy
++ Remove photo
+- Reset
++ Security verification
++ Sign Up | LinkedIn
++ Sign in
+- Sign in to view more jobs
+- Sign in with Email
+- This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection.
+- Under 10 applicants
++ User Agreement
+- We couldn’t find a match for
+- We're working to bring back all filters, but in the meantime, you can type them directly into your search to refine your results.
+- Where are the filters?
+- You're now using AI-powered job search
++ or
 ```
 
 ---
